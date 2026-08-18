@@ -1,0 +1,17 @@
+# Explain It Like You Built It
+
+## How I Deploy My Portfolio Website Using Firebase
+
+One part of my portfolio website that I wanted to understand better was how my website gets published and becomes accessible online using Firebase. I built my portfolio website locally, and the project contains files such as HTML, CSS, JavaScript, a `public` folder, `firebase.json`, and `.firebaserc`. At first, I understood Firebase mainly as the service that made my website available online, but I wanted to understand what actually happens between my local project and the live website.
+
+The first important part is the **Firebase configuration**. My project contains a file called `firebase.json`. I think of this file as the configuration or instruction file for Firebase. It tells the Firebase tools how my local project should be handled, including settings related to hosting. The actual website files are still my HTML, CSS, JavaScript, images, and other assets. The `firebase.json` file does not contain the website itself; instead, it helps Firebase understand how to handle and deploy those files.
+
+Another file in my project is `.firebaserc`. Its purpose is to connect my local Firebase configuration with the Firebase project that I am working with. In simple terms, it helps identify which Firebase project should be used when I work with Firebase commands from my local project. This means my website project on my computer and the corresponding Firebase project are connected through the Firebase configuration.
+
+After the project is configured, I can use the Firebase CLI to deploy the website. The important command is `firebase deploy`. I understand this command as telling Firebase to take the configured website files from my local project and publish them through Firebase Hosting. The command does not create my website from nothing. I have already built the website; the deployment process makes that existing website available through Firebase's hosting infrastructure.
+
+The overall process can therefore be thought of as a simple flow: I first build and test my website locally, Firebase configuration tells the Firebase tools how the project should be handled, and then the deployment command publishes the website to Firebase Hosting. Once the deployment is successful, people can access the published version of my portfolio through its online URL. If I make changes to my website later, I can update the local files and deploy them again so the online version can reflect those changes.
+
+Understanding this process helped me realize that deploying a website is not the same as building the website itself. Building involves creating the pages, styling, content, and functionality, while deployment is the process of taking that finished project and making it available on a hosting service. Before learning this, I mostly thought of Firebase as something that simply "put my website online." Now I understand that there is a configuration layer connecting my local project to the Firebase project and a deployment process that publishes the website.
+
+This is a real part of my own portfolio project because I actually use Firebase in my project. By understanding the purpose of `firebase.json`, `.firebaserc`, and the deployment process, I can now explain what happens when my portfolio moves from my computer to a live website instead of treating the deployment process as something that AI or a tool does automatically for me.

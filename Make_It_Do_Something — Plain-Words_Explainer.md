@@ -33,8 +33,9 @@ My portfolio includes a working **Contact Form** ("Send a Message") where visito
 ## Evidence of Live Working Test
 
 - **Live URL:** https://anstevelynnn.web.app/#contact
+- **Firestore Document ID:** `CJTzOxoqQCqZ2cMSJ3aY` (collection: `messages`, Firebase Spark free tier)
 - **Screenshot 1:** Confirmation message displayed on the live site after submitting a real test message.
-<img width="1024" height="320" alt="image" src="https://github.com/user-attachments/assets/8deaac57-218a-4619-ac3e-ed3fd8cae372" />
+<img width="1024" height="640" alt="image" src="https://github.com/user-attachments/assets/8deaac57-218a-4619-ac3e-ed3fd8cae372" />
 
 - **Screenshot 2:** The saved test document appearing in Firebase Console → Cloud Firestore → `messages` collection with the submitted fields and server timestamp.
 - <img width="1024" height="640" alt="image" src="https://github.com/user-attachments/assets/3c0dd353-a5db-414b-b131-e5e205cc7e84" />
